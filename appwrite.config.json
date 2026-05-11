@@ -1,0 +1,57 @@
+{
+    "projectId": "<PROJECT_ID>",
+    "projectName": "Rust Function Examples",
+    "functions": [
+        {
+            "$id": "rust-image-optimizer",
+            "name": "Rust Image Optimizer",
+            "runtime": "rust-1.83",
+            "execute": ["any"],
+            "events": [],
+            "schedule": "",
+            "timeout": 60,
+            "enabled": true,
+            "logging": true,
+            "entrypoint": "lib.rs",
+            "commands": "",
+            "scopes": [],
+            "buildSpecification": "s-8vcpu-8gb",
+            "runtimeSpecification": "s-8vcpu-8gb",
+            "path": "functions/rust-image-optimizer"
+        },
+        {
+            "$id": "rust-pdf-invoice",
+            "name": "Rust PDF Invoice",
+            "runtime": "rust-1.83",
+            "execute": ["any"],
+            "events": [],
+            "schedule": "",
+            "timeout": 30,
+            "enabled": true,
+            "logging": true,
+            "entrypoint": "lib.rs",
+            "commands": "",
+            "scopes": [],
+            "buildSpecification": "s-8vcpu-8gb",
+            "runtimeSpecification": "s-8vcpu-8gb",
+            "path": "functions/rust-pdf-invoice"
+        },
+        {
+            "$id": "rust-webhook-receiver",
+            "name": "Rust Webhook Receiver",
+            "runtime": "rust-1.83",
+            "execute": ["any"],
+            "events": [],
+            "schedule": "",
+            "timeout": 30,
+            "enabled": true,
+            "logging": true,
+            "entrypoint": "lib.rs",
+            "commands": "",
+            "scopes": [],
+            "buildSpecification": "s-8vcpu-8gb",
+            "runtimeSpecification": "s-8vcpu-8gb",
+            "path": "functions/rust-webhook-receiver"
+        }
+    ]
+}
